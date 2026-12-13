@@ -1,32 +1,16 @@
-自分用Agent Skills置き場
+自分用Agent Skills置き場（移行済み）
 
-## スキルのインストール方法
+> [!IMPORTANT]
+> このリポジトリのスキルは [s2terminal/dotfiles](https://github.com/s2terminal/dotfiles) の `agent-skills/` に移行しました。
+> このリポジトリは今後更新せず、アーカイブします。
 
-### Claude Codeのプラグインマーケットプレイスを使う場合
+## 移行先での使い方
+
+Claudeのプラグインマーケットプレイスとして使う場合は、追加先を `s2terminal/dotfiles` に変更してください。
 
 ```
-/plugin marketplace add s2terminal/agent-skill
+/plugin marketplace add s2terminal/dotfiles
 /plugin install markdown-writer@s2terminal
 ```
 
-Claude Code 2.1.275以降では、マーケットプレイスの追加とインストールを1ステップで実行できます。
-
-```
-/plugin install markdown-writer --marketplace s2terminal/agent-skill
-```
-
-### 手動でコピーする場合
-
-```
-$ mkdir -p ~/.claude/skills
-$ cp -r skill/xxxxxxxx ~/.claude/skills
-```
-
-[vercel-labs/skills](https://github.com/vercel-labs/skills)を使う場合
-
-```
-$ npx skills add https://github.com/s2terminal/agent-skill
-$ npx skills add https://github.com/s2terminal/agent-skill/tree/main/skill/xxxxxxxx
-```
-
-[skills.sh/s2terminal/agent-skill](https://www.skills.sh/s2terminal/agent-skill)
+詳しくは [s2terminal/dotfiles のREADME](https://github.com/s2terminal/dotfiles#agent-skills) を参照してください。
